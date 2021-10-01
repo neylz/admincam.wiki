@@ -1,4 +1,4 @@
-![banner](https://i.imgur.com/sS6zrRH.png)
+![banner](https://i.imgur.com/kT9Qs7w.png)
 # What it is ?
 It is a minecraft's datapack for servers (although it works on solo worlds), for moderators, administrators in their moderation task.
 
