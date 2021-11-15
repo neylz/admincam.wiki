@@ -13,5 +13,6 @@ After that, you can directly delete the files from the datapack.
 
 Be careful, using `reload` or restarting your server or map will result in the need to restart the operation.
 
-Now that you have uninstalled the datapack I hope you will install a newer version 👀 
+Now that you have uninstalled the datapack I hope you will install a newer version 👀
+
 (uninstalling the datapack completely is not necessary since version 1.0; you can just delete the old files, put in the new ones and do a `reload` or restart your map/server)
