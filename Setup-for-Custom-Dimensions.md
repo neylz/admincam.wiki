@@ -10,13 +10,13 @@ You find two files :
 
 
 ## First File
-Let's start with the first one, `dimensions.reloadtp.mcfunction`. Open it in an editor, I personally use VSCode with Data-pack Helper Plus extention form SPGoding.
+Let's start with the first one, `dimensions.reloadtp.mcfunction`. Open it in an editor, I personally use VSCode with Data-pack Helper Plus extention form [@SPGoding](https://github.com/SPGoding).
 
 You now have this:
 
 ![](https://i.imgur.com/XaOp4jQ.png)
 
-You will need to modify `namespace:custom_dimension` with the namespace of the datapack or mod adding the custom dimension in place of `namespace`. In place of `custom_dimension` write the name of the dimension.
+You will need to modify `namespace:custom_dimension` with the [namespace](https://minecraft.fandom.com/wiki/Resource_location#:~:text=A%20namespace%20is%20a%20domain,have%20a%20function%20named%20start%20.) of the datapack or mod adding the custom dimension in place of `namespace`. In place of `custom_dimension` write the name of the dimension.
 
 ![](https://i.imgur.com/m9LoC5e.png)
 
