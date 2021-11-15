@@ -13,4 +13,4 @@ Please READ the `Setup Custom Dimensions` if you use it with an other datapack a
  - [First Steps](https://github.com/Neylz/admincam/wiki/First-Steps)
  - [Settings](https://github.com/Neylz/admincam/wiki/Settings)
  - [Setup for Custom Dimensions or Moded dimensions](https://github.com/Neylz/admincam/wiki/Setup-for-Custom-Dimensions)
- - Uninstall
+ - [Uninstall](https://github.com/Neylz/admincam/wiki/Uninstall-AdminCam)
