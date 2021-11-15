@@ -10,6 +10,7 @@ Moreover this datapack can be used in solo or on server for redstoners who want 
 Please READ the `Setup Custom Dimensions` if you use it with an other datapack adding custom dimensions.
 
 # Sections of this wiki :
- - First Steps
- - Setup for my Custom dimensions
+ - [First Steps](https://github.com/Neylz/admincam/wiki/First-Steps)
+ - [Settings](https://github.com/Neylz/admincam/wiki/Settings)
+ - [Setup for Custom Dimensions or Moded dimensions](https://github.com/Neylz/admincam/wiki/Setup-for-Custom-Dimensions)
  - Uninstall
