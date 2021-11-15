@@ -1,4 +1,3 @@
-# Settings
 Here we will see what the modifiable parameters in game are.
 The settings are defined GLOBALLY; that is, if one player changes them, it will apply to everyone.
 
