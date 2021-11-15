@@ -1,4 +1,3 @@
-# First Steps
 
 ## Adding yourself as user of AdminCam
 For that you must be in a first time [op](https://minecraft.fandom.com/wiki/Commands/op) on your map. If you are in SinglePlayer start LAN with Allow Cheats : ON.
